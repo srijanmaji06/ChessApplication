@@ -1,0 +1,11 @@
+com\chess\server\database\DatabaseManager.class
+com\chess\server\elo\EloCalculator.class
+com\chess\server\ChessServer$MatchmakingMonitor.class
+com\chess\server\game\GameRoom.class
+com\chess\server\protocol\MessageEnvelope.class
+com\chess\server\matchmaking\MatchmakingQueue$QueueEntry.class
+com\chess\server\ChessServer.class
+com\chess\server\network\ClientHandler$1.class
+com\chess\server\protocol\MessageType.class
+com\chess\server\matchmaking\MatchmakingQueue.class
+com\chess\server\network\ClientHandler.class

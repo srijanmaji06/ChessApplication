@@ -1,0 +1,16 @@
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\King.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\Rook.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\Bishop.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\PieceColor.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\Queen.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\board\ChessBoard.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\Knight.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\Pawn.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\moves\MoveGenerator.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\moves\GameStateAnalyzer.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\pgn\PGNGenerator.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\Move.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\ai\Evaluator.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\ai\ChessEngine.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\Piece.java
+D:\ChessProjectTemp\chess-engine\src\main\java\com\chess\engine\model\PieceType.java

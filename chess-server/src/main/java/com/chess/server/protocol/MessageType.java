@@ -1,0 +1,43 @@
+package com.chess.server.protocol;
+
+public enum MessageType {
+    
+    LOGIN_REQUEST,
+    LOGIN_SUCCESS,
+    LOGIN_FAILURE,
+    REGISTER_REQUEST,
+    REGISTER_SUCCESS,
+    REGISTER_FAILURE,
+    
+    
+    JOIN_QUEUE,
+    LEAVE_QUEUE,
+    GAME_START,
+    
+    
+    MOVE,
+    GAME_OVER,
+    RESIGN,
+    DRAW_OFFER,
+    DRAW_RESPONSE,
+    REMATCH_REQUEST,
+    REMATCH_RESPONSE,
+    
+    
+    CHAT,
+    FRIEND_REQUEST,
+    FRIEND_RESPONSE,
+    FRIEND_LIST_REQUEST,
+    FRIEND_LIST_RESPONSE,
+    
+    
+    LEADERBOARD_REQUEST,
+    LEADERBOARD_RESPONSE,
+    PROFILE_REQUEST,
+    PROFILE_RESPONSE,
+    MATCH_HISTORY_REQUEST,
+    MATCH_HISTORY_RESPONSE,
+    
+    
+    ERROR
+}
