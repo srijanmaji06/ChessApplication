@@ -1,0 +1,8 @@
+com\chess\client\protocol\MessageType.class
+com\chess\client\network\ServerConnection$MessageReceiver.class
+com\chess\client\ChessClientApp.class
+com\chess\client\state\ClientState.class
+com\chess\client\network\ServerConnection.class
+com\chess\client\network\MessageHandler.class
+com\chess\client\network\ServerConnection$1.class
+com\chess\client\ChessClientApp$1.class
